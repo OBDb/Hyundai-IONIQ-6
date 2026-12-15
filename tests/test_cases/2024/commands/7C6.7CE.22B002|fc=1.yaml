@@ -15,6 +15,13 @@ test_cases:
     7CE2100FF9300AE6000
     7CE220000AAAAAAAAAA
 - expected_values:
+    IONIQ6_ODO: 45497
+    IONIQ6_ODO_MI: 0
+  response: |-
+    7CE100F62B002E00000
+    7CE2100FF9300B1B900
+    7CE220000AAAAAAAAAA
+- expected_values:
     IONIQ6_ODO: 45063
     IONIQ6_ODO_MI: 0
   response: |-
