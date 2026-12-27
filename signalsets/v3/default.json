@@ -494,6 +494,22 @@
   "signals": [
     {"id": "IONIQ6_AC_COMPRESSOR_OPERATION_RPM", "path": "Climate", "fmt": {"bix": 208, "len": 16, "max": 1310700, "mul": 20, "unit": "rpm" }, "name": "A/C compressor operation RPM"}
   ]},
+{ "hdr": "7E4", "rax": "7EC", "fcm1": true, "dbg": true, "cmd": {"22": "0133"}, "freq": 5,
+  "signals": [
+    {"id": "IONIQ6_HVBAT_T_1", "path": "Battery", "fmt": {"bix": 32, "len": 8, "max": 157, "min": -98, "add": -98, "nullmin": -48, "unit": "celsius" }, "name": "HV battery temperature, sensor 1"},
+    {"id": "IONIQ6_HVBAT_T_2", "path": "Battery", "fmt": {"bix": 40, "len": 8, "max": 157, "min": -98, "add": -98, "nullmin": -48, "unit": "celsius" }, "name": "HV battery temperature, sensor 2"},
+    {"id": "IONIQ6_HVBAT_T_3", "path": "Battery", "fmt": {"bix": 48, "len": 8, "max": 157, "min": -98, "add": -98, "nullmin": -48, "unit": "celsius" }, "name": "HV battery temperature, sensor 3"},
+    {"id": "IONIQ6_HVBAT_T_4", "path": "Battery", "fmt": {"bix": 56, "len": 8, "max": 157, "min": -98, "add": -98, "nullmin": -48, "unit": "celsius" }, "name": "HV battery temperature, sensor 4"},
+    {"id": "IONIQ6_HVBAT_T_5", "path": "Battery", "fmt": {"bix": 64, "len": 8, "max": 157, "min": -98, "add": -98, "nullmin": -48, "unit": "celsius" }, "name": "HV battery temperature, sensor 5"},
+    {"id": "IONIQ6_HVBAT_T_6", "path": "Battery", "fmt": {"bix": 72, "len": 8, "max": 157, "min": -98, "add": -98, "nullmin": -48, "unit": "celsius" }, "name": "HV battery temperature, sensor 6"},
+    {"id": "IONIQ6_HVBAT_T_7", "path": "Battery", "fmt": {"bix": 80, "len": 8, "max": 157, "min": -98, "add": -98, "nullmin": -48, "unit": "celsius" }, "name": "HV battery temperature, sensor 7"}
+  ]},
+{ "hdr": "7E4", "rax": "7EC", "fcm1": true, "dbg": true, "cmd": {"22": "01F2"}, "freq": 15,
+  "signals": [
+    {"id": "IONIQ6_CHG_EST_50_RAW",  "path": "Battery", "fmt": {"bix": 64,  "len": 16, "max": 65535, "unit": "scalar" }, "name": "Charge time estimate at 50 kW, raw"},
+    {"id": "IONIQ6_CHG_EST_100_RAW", "path": "Battery", "fmt": {"bix": 168, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Charge time estimate at 100 kW, raw"},
+    {"id": "IONIQ6_CHG_EST_175_RAW", "path": "Battery", "fmt": {"bix": 912, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Charge time estimate at 175 kW, raw"}
+  ]},
 { "hdr": "7E5", "rax": "7ED", "cmd": {"22": "E001"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2026 },
   "signals": [
     {"id": "IONIQ6_CHARGE_MODE_DC_TARGET_VOLTAGE",           "path": "Battery", "fmt": {"bix": 64,  "len": 16, "max": 6553.5, "div": 10, "unit": "volts" }, "name": "Charge mode DC target voltage"},
